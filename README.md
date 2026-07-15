@@ -29,6 +29,14 @@ npm run build
 npm run start
 ```
 
+Các script mặc định dùng Next.js và tương thích với Vercel. Khi cần build theo định dạng Sites/Cloudflare, dùng:
+
+```bash
+npm run dev:sites
+npm run build:sites
+npm run start:sites
+```
+
 ## Cấu trúc chính
 
 - `app/`: route, metadata, sitemap và robots
