@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = { title: "Chính sách bảo mật", alternates: { canonical: "/privacy" } };
+export default function PrivacyPage() { return <section className="section container prose-page"><p className="hero-eyebrow">CHÍNH SÁCH</p><h1>Chính sách bảo mật</h1><p>Cập nhật: 15/07/2026</p><h2>Phạm vi bản demo</h2><p>Website hiện là phiên bản trình diễn. Biểu mẫu không gửi thông tin đến dịch vụ bên ngoài và không lưu dữ liệu vào cơ sở dữ liệu.</p><h2>Dữ liệu liên hệ</h2><p>Khi hệ thống chính thức được triển khai, mục đích thu thập, thời gian lưu trữ và quyền của người dùng sẽ được công bố đầy đủ trước khi tiếp nhận dữ liệu thật.</p><h2>Cookie và phân tích</h2><p>Bản demo không tích hợp công cụ quảng cáo hoặc theo dõi của bên thứ ba.</p></section>; }
